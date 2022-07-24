@@ -44,6 +44,33 @@
   </entry>
   
   <entry>
+    <title>第11章 时间序列</title>
+    <link href="https://liujun994.github.io/2022/07/12/python3/"/>
+    <id>https://liujun994.github.io/2022/07/12/python3/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T10:53:54.955Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h4 id=&quot;Python3-面向对象&quot;&gt;&lt;a href=&quot;#Python3-面向对象&quot; class=&quot;headerlink&quot; title=&quot;Python3 面向对象&quot;&gt;&lt;/a&gt;Python3</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Shell 变量</title>
     <link href="https://liujun994.github.io/2022/07/12/shell-bian-liang/"/>
     <id>https://liujun994.github.io/2022/07/12/shell-bian-liang/</id>
@@ -155,18 +182,73 @@
   </entry>
   
   <entry>
-    <title>第11章 时间序列</title>
-    <link href="https://liujun994.github.io/2022/07/12/python3/"/>
-    <id>https://liujun994.github.io/2022/07/12/python3/</id>
+    <title>第06章 数据加载、存储与文件格式</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/</id>
     <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T10:53:54.955Z</updated>
+    <updated>2022-07-12T11:03:07.459Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;h4 id=&quot;Python3-面向对象&quot;&gt;&lt;a href=&quot;#Python3-面向对象&quot; class=&quot;headerlink&quot; title=&quot;Python3 面向对象&quot;&gt;&lt;/a&gt;Python3</summary>
+    <summary type="html">&lt;p&gt;访问数据是使用本书所介绍的这些工具的第一步。我会着重介绍pandas的数据输入与输出，虽然别的库中也有不少以此为目的的工具。&lt;/p&gt;
+&lt;p&gt;输入输出通常可以划分为几个大类：读取文本文件和其他更高效的磁盘存储格式，加载数据库中的数据，利用Web</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第04章 NumPy基础：数组和矢量计算</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T12:13:48.392Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;NumPy（Numerical</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第05章 pandas入门</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-05-zhang-pandas-ru-men/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-05-zhang-pandas-ru-men/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:02:44.019Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;pandas是本书后续内容的首选库。它含有使数据清洗和分析工作变得更快更简单的数据结构和操作工具。pandas经常和其它工具一同使用，如数值计算工具NumPy和SciPy，分析库statsmodels和scikit-learn，和数据可视化库matplotlib。panda</summary>
         
       
     
@@ -264,61 +346,6 @@
   </entry>
   
   <entry>
-    <title>第04章 NumPy基础：数组和矢量计算</title>
-    <link href="https://liujun994.github.io/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/"/>
-    <id>https://liujun994.github.io/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T12:13:48.392Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;NumPy（Numerical</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第06章 数据加载、存储与文件格式</title>
-    <link href="https://liujun994.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/"/>
-    <id>https://liujun994.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:03:07.459Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;访问数据是使用本书所介绍的这些工具的第一步。我会着重介绍pandas的数据输入与输出，虽然别的库中也有不少以此为目的的工具。&lt;/p&gt;
-&lt;p&gt;输入输出通常可以划分为几个大类：读取文本文件和其他更高效的磁盘存储格式，加载数据库中的数据，利用Web</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
     <title>第10章 数据聚合与分组运算</title>
     <link href="https://liujun994.github.io/2022/07/12/di-10-zhang-shu-ju-ju-he-yu-fen-zu-yun-suan/"/>
     <id>https://liujun994.github.io/2022/07/12/di-10-zhang-shu-ju-ju-he-yu-fen-zu-yun-suan/</id>
@@ -331,34 +358,6 @@
         
         
     <summary type="html">&lt;p&gt;对数据集进行分组并对各组应用一个函数（无论是聚合还是转换），通常是数据分析工作中的重要环节。在将数据集加载、融合、准备好之后，通常就是计算分组统计或生成透视表。pandas提供了一个灵活高效的gruopby功能，它使你能以一种自然的方式对数据集进行切片、切块、摘要等操作。&lt;</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第12章 pandas高级应用</title>
-    <link href="https://liujun994.github.io/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/"/>
-    <id>https://liujun994.github.io/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:13:41.955Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;前面的章节关注于不同类型的数据规整流程和NumPy、pandas与其它库的特点。随着时间的发展，pandas发展出了更多适合高级用户的功能。本章就要深入学习pandas的高级功能。&lt;/p&gt;
-&lt;h1 id=&quot;12-1-分类数据&quot;&gt;&lt;a href=&quot;#12-1-分类数据&quot;</summary>
         
       
     
@@ -402,75 +401,19 @@
   </entry>
   
   <entry>
-    <title>第11章 时间序列</title>
-    <link href="https://liujun994.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/"/>
-    <id>https://liujun994.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/</id>
+    <title>第12章 pandas高级应用</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/</id>
     <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:09:47.229Z</updated>
+    <updated>2022-07-12T11:13:41.955Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;时间序列（time</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>附录B 更多关于IPython的内容（完）</title>
-    <link href="https://liujun994.github.io/2022/07/12/fu-lu-b-geng-duo-guan-yu-ipython-de-nei-rong-wan/"/>
-    <id>https://liujun994.github.io/2022/07/12/fu-lu-b-geng-duo-guan-yu-ipython-de-nei-rong-wan/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:10:35.095Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;第2章中，我们学习了IPython shell和Jupyter notebook的基础。本章中，我们会探索IPython更深层次的功能，可以从控制台或在jupyter使用。&lt;/p&gt;
-&lt;h1 id=&quot;B-1-使用命令历史&quot;&gt;&lt;a href=&quot;#B-1-使用命令历史&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第1章 准备工作</title>
-    <link href="https://liujun994.github.io/2022/07/12/fu-lu-a-numpy-gao-ji-ying-yong/"/>
-    <id>https://liujun994.github.io/2022/07/12/fu-lu-a-numpy-gao-ji-ying-yong/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:13:57.034Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;在这篇附录中，我会深入NumPy库的数组计算。这会包括ndarray更内部的细节，和更高级的数组操作和算法。&lt;/p&gt;
-&lt;p&gt;本章包括了一些杂乱的章节，不需要仔细研究。&lt;/p&gt;
-&lt;h1 id=&quot;A-1-ndarray对象的内部机理&quot;&gt;&lt;a</summary>
+    <summary type="html">&lt;p&gt;前面的章节关注于不同类型的数据规整流程和NumPy、pandas与其它库的特点。随着时间的发展，pandas发展出了更多适合高级用户的功能。本章就要深入学习pandas的高级功能。&lt;/p&gt;
+&lt;h1 id=&quot;12-1-分类数据&quot;&gt;&lt;a href=&quot;#12-1-分类数据&quot;</summary>
         
       
     
@@ -514,18 +457,75 @@
   </entry>
   
   <entry>
-    <title>第05章 pandas入门</title>
-    <link href="https://liujun994.github.io/2022/07/12/di-05-zhang-pandas-ru-men/"/>
-    <id>https://liujun994.github.io/2022/07/12/di-05-zhang-pandas-ru-men/</id>
+    <title>附录B 更多关于IPython的内容（完）</title>
+    <link href="https://liujun994.github.io/2022/07/12/fu-lu-b-geng-duo-guan-yu-ipython-de-nei-rong-wan/"/>
+    <id>https://liujun994.github.io/2022/07/12/fu-lu-b-geng-duo-guan-yu-ipython-de-nei-rong-wan/</id>
     <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:02:44.019Z</updated>
+    <updated>2022-07-12T11:10:35.095Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;pandas是本书后续内容的首选库。它含有使数据清洗和分析工作变得更快更简单的数据结构和操作工具。pandas经常和其它工具一同使用，如数值计算工具NumPy和SciPy，分析库statsmodels和scikit-learn，和数据可视化库matplotlib。panda</summary>
+    <summary type="html">&lt;p&gt;第2章中，我们学习了IPython shell和Jupyter notebook的基础。本章中，我们会探索IPython更深层次的功能，可以从控制台或在jupyter使用。&lt;/p&gt;
+&lt;h1 id=&quot;B-1-使用命令历史&quot;&gt;&lt;a href=&quot;#B-1-使用命令历史&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第11章 时间序列</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:09:47.229Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;时间序列（time</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第1章 准备工作</title>
+    <link href="https://liujun994.github.io/2022/07/12/fu-lu-a-numpy-gao-ji-ying-yong/"/>
+    <id>https://liujun994.github.io/2022/07/12/fu-lu-a-numpy-gao-ji-ying-yong/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:13:57.034Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;在这篇附录中，我会深入NumPy库的数组计算。这会包括ndarray更内部的细节，和更高级的数组操作和算法。&lt;/p&gt;
+&lt;p&gt;本章包括了一些杂乱的章节，不需要仔细研究。&lt;/p&gt;
+&lt;h1 id=&quot;A-1-ndarray对象的内部机理&quot;&gt;&lt;a</summary>
         
       
     
