@@ -3,11 +3,11 @@
   <title>Jun Liu Blog</title>
   
   
-  <link href="https://liujunblog.gitee.io/blog/atom.xml" rel="self"/>
+  <link href="https://liujun994.github.io/atom.xml" rel="self"/>
   
-  <link href="https://liujunblog.gitee.io/blog/"/>
+  <link href="https://liujun994.github.io/"/>
   <updated>2022-06-25T15:32:41.000Z</updated>
-  <id>https://liujunblog.gitee.io/blog/</id>
+  <id>https://liujun994.github.io/</id>
   
   <author>
     <name>Jun Liu</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>Hello</title>
-    <link href="https://liujunblog.gitee.io/blog/2023/08/20/test-figure/"/>
-    <id>https://liujunblog.gitee.io/blog/2023/08/20/test-figure/</id>
+    <link href="https://liujun994.github.io/2023/08/20/test-figure/"/>
+    <id>https://liujun994.github.io/2023/08/20/test-figure/</id>
     <published>2023-08-20T06:46:20.555Z</published>
     <updated>2022-06-25T15:32:41.000Z</updated>
     
@@ -34,21 +34,21 @@
     
     
     
-    <category term="学习" scheme="https://liujunblog.gitee.io/blog/categories/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="学习" scheme="https://liujun994.github.io/categories/%E5%AD%A6%E4%B9%A0/"/>
     
     
-    <category term="jQuery" scheme="https://liujunblog.gitee.io/blog/tags/jQuery/"/>
+    <category term="jQuery" scheme="https://liujun994.github.io/tags/jQuery/"/>
     
-    <category term="表格" scheme="https://liujunblog.gitee.io/blog/tags/%E8%A1%A8%E6%A0%BC/"/>
+    <category term="表格" scheme="https://liujun994.github.io/tags/%E8%A1%A8%E6%A0%BC/"/>
     
-    <category term="表单验证" scheme="https://liujunblog.gitee.io/blog/tags/%E8%A1%A8%E5%8D%95%E9%AA%8C%E8%AF%81/"/>
+    <category term="表单验证" scheme="https://liujun994.github.io/tags/%E8%A1%A8%E5%8D%95%E9%AA%8C%E8%AF%81/"/>
     
   </entry>
   
   <entry>
     <title>Hello</title>
-    <link href="https://liujunblog.gitee.io/blog/2023/08/20/lizi2-2/"/>
-    <id>https://liujunblog.gitee.io/blog/2023/08/20/lizi2-2/</id>
+    <link href="https://liujun994.github.io/2023/08/20/lizi2-2/"/>
+    <id>https://liujun994.github.io/2023/08/20/lizi2-2/</id>
     <published>2023-08-20T06:46:20.483Z</published>
     <updated>2022-06-25T13:31:59.000Z</updated>
     
@@ -63,21 +63,21 @@
     
     
     
-    <category term="学习" scheme="https://liujunblog.gitee.io/blog/categories/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="学习" scheme="https://liujun994.github.io/categories/%E5%AD%A6%E4%B9%A0/"/>
     
     
-    <category term="jQuery" scheme="https://liujunblog.gitee.io/blog/tags/jQuery/"/>
+    <category term="jQuery" scheme="https://liujun994.github.io/tags/jQuery/"/>
     
-    <category term="表格" scheme="https://liujunblog.gitee.io/blog/tags/%E8%A1%A8%E6%A0%BC/"/>
+    <category term="表格" scheme="https://liujun994.github.io/tags/%E8%A1%A8%E6%A0%BC/"/>
     
-    <category term="表单验证" scheme="https://liujunblog.gitee.io/blog/tags/%E8%A1%A8%E5%8D%95%E9%AA%8C%E8%AF%81/"/>
+    <category term="表单验证" scheme="https://liujun994.github.io/tags/%E8%A1%A8%E5%8D%95%E9%AA%8C%E8%AF%81/"/>
     
   </entry>
   
   <entry>
     <title>Hello World</title>
-    <link href="https://liujunblog.gitee.io/blog/2023/08/20/hello-world/"/>
-    <id>https://liujunblog.gitee.io/blog/2023/08/20/hello-world/</id>
+    <link href="https://liujun994.github.io/2023/08/20/hello-world/"/>
+    <id>https://liujun994.github.io/2023/08/20/hello-world/</id>
     <published>2023-08-20T06:46:20.476Z</published>
     <updated>2022-06-25T11:35:59.000Z</updated>
     
@@ -97,8 +97,8 @@
   
   <entry>
     <title>Hello World</title>
-    <link href="https://liujunblog.gitee.io/blog/2023/08/20/hello-world-fu-ben/"/>
-    <id>https://liujunblog.gitee.io/blog/2023/08/20/hello-world-fu-ben/</id>
+    <link href="https://liujun994.github.io/2023/08/20/hello-world-fu-ben/"/>
+    <id>https://liujun994.github.io/2023/08/20/hello-world-fu-ben/</id>
     <published>2023-08-20T06:46:20.459Z</published>
     <updated>2022-06-25T13:18:34.000Z</updated>
     
@@ -113,15 +113,15 @@
     
     
     
-    <category term="科研" scheme="https://liujunblog.gitee.io/blog/categories/%E7%A7%91%E7%A0%94/"/>
+    <category term="科研" scheme="https://liujun994.github.io/categories/%E7%A7%91%E7%A0%94/"/>
     
     
   </entry>
   
   <entry>
     <title>Python 推导式</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/python4/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/python4/</id>
+    <link href="https://liujun994.github.io/2022/07/12/python4/"/>
+    <id>https://liujun994.github.io/2022/07/12/python4/</id>
     <published>2022-07-12T08:43:25.000Z</published>
     <updated>2022-07-12T08:51:50.000Z</updated>
     
@@ -136,19 +136,19 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第11章 时间序列</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/python3/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/python3/</id>
+    <link href="https://liujun994.github.io/2022/07/12/python3/"/>
+    <id>https://liujun994.github.io/2022/07/12/python3/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T10:53:54.000Z</updated>
     
@@ -163,19 +163,19 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>Shell 变量</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/shell-bian-liang/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/shell-bian-liang/</id>
+    <link href="https://liujun994.github.io/2022/07/12/shell-bian-liang/"/>
+    <id>https://liujun994.github.io/2022/07/12/shell-bian-liang/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:31:22.000Z</updated>
     
@@ -190,19 +190,19 @@
     
     
     
-    <category term="Linux" scheme="https://liujunblog.gitee.io/blog/categories/Linux/"/>
+    <category term="Linux" scheme="https://liujun994.github.io/categories/Linux/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>附录A NumPy高级应用</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-01-zhang-zhun-bei-gong-zuo/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-01-zhang-zhun-bei-gong-zuo/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-01-zhang-zhun-bei-gong-zuo/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-01-zhang-zhun-bei-gong-zuo/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T10:58:07.000Z</updated>
     
@@ -217,21 +217,21 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
-    <category term="学习" scheme="https://liujunblog.gitee.io/blog/categories/python/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="学习" scheme="https://liujun994.github.io/categories/python/%E5%AD%A6%E4%B9%A0/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第2章 Python语法基础，IPython和Jupyter Notebooks</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-02-zhang-python-yu-fa-ji-chu-ipython-he-jupyter-notebooks/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-02-zhang-python-yu-fa-ji-chu-ipython-he-jupyter-notebooks/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-02-zhang-python-yu-fa-ji-chu-ipython-he-jupyter-notebooks/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-02-zhang-python-yu-fa-ji-chu-ipython-he-jupyter-notebooks/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:43:08.000Z</updated>
     
@@ -246,19 +246,19 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第03章Python的数据结构、函数和文件</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-03-zhang-python-de-shu-ju-jie-gou-han-shu-he-wen-jian/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-03-zhang-python-de-shu-ju-jie-gou-han-shu-he-wen-jian/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-03-zhang-python-de-shu-ju-jie-gou-han-shu-he-wen-jian/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-03-zhang-python-de-shu-ju-jie-gou-han-shu-he-wen-jian/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:15:17.000Z</updated>
     
@@ -274,73 +274,19 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第04章 NumPy基础：数组和矢量计算</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T12:13:48.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;NumPy（Numerical</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第07章 数据清洗和准备</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-07-zhang-shu-ju-qing-xi-he-zhun-bei/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-07-zhang-shu-ju-qing-xi-he-zhun-bei/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:05:39.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;在数据分析和建模的过程中，相当多的时间要用在数据准备上：加载、清理、转换以及重塑。这些工作会占到分析师时间的80%或更多。有时，存储在文件和数据库中的数据的格式不适合某个特定的任务。许多研究者都选择使用通用编程语言（如Python、Perl、R或Java）或UNIX文本处理</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第05章 pandas入门</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-05-zhang-pandas-ru-men/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-05-zhang-pandas-ru-men/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-05-zhang-pandas-ru-men/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-05-zhang-pandas-ru-men/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:02:44.000Z</updated>
     
@@ -355,19 +301,73 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第07章 数据清洗和准备</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-07-zhang-shu-ju-qing-xi-he-zhun-bei/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-07-zhang-shu-ju-qing-xi-he-zhun-bei/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:05:39.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;在数据分析和建模的过程中，相当多的时间要用在数据准备上：加载、清理、转换以及重塑。这些工作会占到分析师时间的80%或更多。有时，存储在文件和数据库中的数据的格式不适合某个特定的任务。许多研究者都选择使用通用编程语言（如Python、Perl、R或Java）或UNIX文本处理</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第04章 NumPy基础：数组和矢量计算</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-04-zhang-numpy-ji-chu-shu-zu-he-shi-liang-ji-suan/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T12:13:48.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;NumPy（Numerical</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第08章 数据规整：聚合、合并和重塑</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:06:35.000Z</updated>
     
@@ -383,46 +383,46 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
-    <title>第09章 绘图和可视化</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-09-zhang-hui-tu-he-ke-shi-hua/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-09-zhang-hui-tu-he-ke-shi-hua/</id>
+    <title>第10章 数据聚合与分组运算</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-10-zhang-shu-ju-ju-he-yu-fen-zu-yun-suan/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-10-zhang-shu-ju-ju-he-yu-fen-zu-yun-suan/</id>
     <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:08:06.000Z</updated>
+    <updated>2022-07-12T11:09:58.000Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;信息可视化（也叫绘图）是数据分析中最重要的工作之一。它可能是探索过程的一部分，例如，帮助我们找出异常值、必要的数据转换、得出有关模型的idea等。另外，做一个可交互的数据可视化也许是工作的最终目标。Python有许多库进行静态或动态的数据可视化，但我这里重要关注于matpl</summary>
+    <summary type="html">&lt;p&gt;对数据集进行分组并对各组应用一个函数（无论是聚合还是转换），通常是数据分析工作中的重要环节。在将数据集加载、融合、准备好之后，通常就是计算分组统计或生成透视表。pandas提供了一个灵活高效的gruopby功能，它使你能以一种自然的方式对数据集进行切片、切块、摘要等操作。&lt;</summary>
         
       
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第12章 pandas高级应用</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-12-zhang-pandas-gao-ji-ying-yong/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:13:41.000Z</updated>
     
@@ -438,101 +438,19 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第10章 数据聚合与分组运算</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-10-zhang-shu-ju-ju-he-yu-fen-zu-yun-suan/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-10-zhang-shu-ju-ju-he-yu-fen-zu-yun-suan/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:09:58.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;对数据集进行分组并对各组应用一个函数（无论是聚合还是转换），通常是数据分析工作中的重要环节。在将数据集加载、融合、准备好之后，通常就是计算分组统计或生成透视表。pandas提供了一个灵活高效的gruopby功能，它使你能以一种自然的方式对数据集进行切片、切块、摘要等操作。&lt;</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第06章 数据加载、存储与文件格式</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:03:07.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;访问数据是使用本书所介绍的这些工具的第一步。我会着重介绍pandas的数据输入与输出，虽然别的库中也有不少以此为目的的工具。&lt;/p&gt;
-&lt;p&gt;输入输出通常可以划分为几个大类：读取文本文件和其他更高效的磁盘存储格式，加载数据库中的数据，利用Web</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第11章 时间序列</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-11-zhang-shi-jian-xu-lie/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-11-zhang-shi-jian-xu-lie/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:09:47.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;时间序列（time</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
   <entry>
     <title>第13章 Python建模库介绍</title>
-    <link href="https://liujunblog.gitee.io/blog/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/"/>
-    <id>https://liujunblog.gitee.io/blog/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/</id>
+    <link href="https://liujun994.github.io/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/</id>
     <published>2022-07-12T08:09:00.000Z</published>
     <updated>2022-07-12T11:08:50.000Z</updated>
     
@@ -548,12 +466,94 @@
     
     
     
-    <category term="python" scheme="https://liujunblog.gitee.io/blog/categories/python/"/>
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
     
     
-    <category term="Typora" scheme="https://liujunblog.gitee.io/blog/tags/Typora/"/>
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
     
-    <category term="Markdown" scheme="https://liujunblog.gitee.io/blog/tags/Markdown/"/>
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第06章 数据加载、存储与文件格式</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:03:07.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;访问数据是使用本书所介绍的这些工具的第一步。我会着重介绍pandas的数据输入与输出，虽然别的库中也有不少以此为目的的工具。&lt;/p&gt;
+&lt;p&gt;输入输出通常可以划分为几个大类：读取文本文件和其他更高效的磁盘存储格式，加载数据库中的数据，利用Web</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第09章 绘图和可视化</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-09-zhang-hui-tu-he-ke-shi-hua/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-09-zhang-hui-tu-he-ke-shi-hua/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:08:06.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;信息可视化（也叫绘图）是数据分析中最重要的工作之一。它可能是探索过程的一部分，例如，帮助我们找出异常值、必要的数据转换、得出有关模型的idea等。另外，做一个可交互的数据可视化也许是工作的最终目标。Python有许多库进行静态或动态的数据可视化，但我这里重要关注于matpl</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第11章 时间序列</title>
+    <link href="https://liujun994.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/"/>
+    <id>https://liujun994.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:09:47.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;时间序列（time</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://liujun994.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://liujun994.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://liujun994.github.io/tags/Markdown/"/>
     
   </entry>
   
