@@ -311,34 +311,6 @@
   </entry>
   
   <entry>
-    <title>第06章 数据加载、存储与文件格式</title>
-    <link href="https://junliu88.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/"/>
-    <id>https://junliu88.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:03:07.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;访问数据是使用本书所介绍的这些工具的第一步。我会着重介绍pandas的数据输入与输出，虽然别的库中也有不少以此为目的的工具。&lt;/p&gt;
-&lt;p&gt;输入输出通常可以划分为几个大类：读取文本文件和其他更高效的磁盘存储格式，加载数据库中的数据，利用Web</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://junliu88.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://junliu88.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://junliu88.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
     <title>第05章 pandas入门</title>
     <link href="https://junliu88.github.io/2022/07/12/di-05-zhang-pandas-ru-men/"/>
     <id>https://junliu88.github.io/2022/07/12/di-05-zhang-pandas-ru-men/</id>
@@ -366,19 +338,19 @@
   </entry>
   
   <entry>
-    <title>第08章 数据规整：聚合、合并和重塑</title>
-    <link href="https://junliu88.github.io/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/"/>
-    <id>https://junliu88.github.io/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/</id>
+    <title>第06章 数据加载、存储与文件格式</title>
+    <link href="https://junliu88.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/"/>
+    <id>https://junliu88.github.io/2022/07/12/di-06-zhang-shu-ju-jia-zai-cun-chu-yu-wen-jian-ge-shi/</id>
     <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:06:35.000Z</updated>
+    <updated>2022-07-12T11:03:07.000Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;在许多应用中，数据可能分散在许多文件或数据库中，存储的形式也不利于分析。本章关注可以聚合、合并、重塑数据的方法。&lt;/p&gt;
-&lt;p&gt;首先，我会介绍pandas的层次化索引，它广泛用于以上操作。然后，我深入介绍了一些特殊的数据操作。在第14章，你可以看到这些工具的多种应用。&lt;/p</summary>
+    <summary type="html">&lt;p&gt;访问数据是使用本书所介绍的这些工具的第一步。我会着重介绍pandas的数据输入与输出，虽然别的库中也有不少以此为目的的工具。&lt;/p&gt;
+&lt;p&gt;输入输出通常可以划分为几个大类：读取文本文件和其他更高效的磁盘存储格式，加载数据库中的数据，利用Web</summary>
         
       
     
@@ -433,6 +405,62 @@
         
         
     <summary type="html">&lt;p&gt;信息可视化（也叫绘图）是数据分析中最重要的工作之一。它可能是探索过程的一部分，例如，帮助我们找出异常值、必要的数据转换、得出有关模型的idea等。另外，做一个可交互的数据可视化也许是工作的最终目标。Python有许多库进行静态或动态的数据可视化，但我这里重要关注于matpl</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://junliu88.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://junliu88.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://junliu88.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第13章 Python建模库介绍</title>
+    <link href="https://junliu88.github.io/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/"/>
+    <id>https://junliu88.github.io/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:08:50.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;本书中，我已经介绍了Python数据分析的编程基础。因为数据分析师和科学家总是在数据规整和准备上花费大量时间，这本书的重点在于掌握这些功能。&lt;/p&gt;
+&lt;p&gt;开发模型选用什么库取决于应用本身。许多统计问题可以用简单方法解决，比如普通的最小二乘回归，其它问题可能需要复杂的机器学</summary>
+        
+      
+    
+    
+    
+    <category term="python" scheme="https://junliu88.github.io/categories/python/"/>
+    
+    
+    <category term="Typora" scheme="https://junliu88.github.io/tags/Typora/"/>
+    
+    <category term="Markdown" scheme="https://junliu88.github.io/tags/Markdown/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>第08章 数据规整：聚合、合并和重塑</title>
+    <link href="https://junliu88.github.io/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/"/>
+    <id>https://junliu88.github.io/2022/07/12/di-08-zhang-shu-ju-gui-zheng-ju-he-he-bing-he-chong-su/</id>
+    <published>2022-07-12T08:09:00.000Z</published>
+    <updated>2022-07-12T11:06:35.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;在许多应用中，数据可能分散在许多文件或数据库中，存储的形式也不利于分析。本章关注可以聚合、合并、重塑数据的方法。&lt;/p&gt;
+&lt;p&gt;首先，我会介绍pandas的层次化索引，它广泛用于以上操作。然后，我深入介绍了一些特殊的数据操作。在第14章，你可以看到这些工具的多种应用。&lt;/p</summary>
         
       
     
@@ -503,46 +531,19 @@
   </entry>
   
   <entry>
-    <title>第11章 时间序列</title>
-    <link href="https://junliu88.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/"/>
-    <id>https://junliu88.github.io/2022/07/12/di-11-zhang-shi-jian-xu-lie/</id>
+    <title>第14章 数据分析案例</title>
+    <link href="https://junliu88.github.io/2022/07/12/di-14-zhang-shu-ju-fen-xi-an-li/"/>
+    <id>https://junliu88.github.io/2022/07/12/di-14-zhang-shu-ju-fen-xi-an-li/</id>
     <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:09:47.000Z</updated>
+    <updated>2022-07-12T11:08:26.000Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;时间序列（time</summary>
-        
-      
-    
-    
-    
-    <category term="python" scheme="https://junliu88.github.io/categories/python/"/>
-    
-    
-    <category term="Typora" scheme="https://junliu88.github.io/tags/Typora/"/>
-    
-    <category term="Markdown" scheme="https://junliu88.github.io/tags/Markdown/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>第13章 Python建模库介绍</title>
-    <link href="https://junliu88.github.io/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/"/>
-    <id>https://junliu88.github.io/2022/07/12/di-13-zhang-python-jian-mo-ku-jie-shao/</id>
-    <published>2022-07-12T08:09:00.000Z</published>
-    <updated>2022-07-12T11:08:50.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;本书中，我已经介绍了Python数据分析的编程基础。因为数据分析师和科学家总是在数据规整和准备上花费大量时间，这本书的重点在于掌握这些功能。&lt;/p&gt;
-&lt;p&gt;开发模型选用什么库取决于应用本身。许多统计问题可以用简单方法解决，比如普通的最小二乘回归，其它问题可能需要复杂的机器学</summary>
+    <summary type="html">&lt;p&gt;本书正文的最后一章，我们来看一些真实世界的数据集。对于每个数据集，我们会用之前介绍的方法，从原始数据中提取有意义的内容。展示的方法适用于其它数据集，也包括你的。本章包含了一些各种各样的案例数据集，可以用来练习。&lt;/p&gt;
+&lt;p&gt;案例数据集可以在Github仓库找到，见第一章。</summary>
         
       
     
